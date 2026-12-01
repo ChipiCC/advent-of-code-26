@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.env
+.DS_Store
+
+# Puzzle inputs are personal: keep examples, ignore real inputs.
+inputs/*
+!inputs/.gitkeep
+!inputs/*_example*.txt
