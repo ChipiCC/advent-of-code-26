@@ -1,10 +1,6 @@
 """Advent of Code 2026 - day 02."""
 
-from math import prod
-
 from aoc.types import Answer
-
-from aoc.utils import process_input
 
 ANSWER_1: Answer | None = None
 ANSWER_2: Answer | None = None
@@ -12,7 +8,7 @@ ANSWER_2: Answer | None = None
 
 
 def part1(data: str) -> Answer:
-    processed_data = process_input("day02.txt")
+    processed_data = data.splitlines()
 
     red = "r"
     orange = "o"
@@ -55,7 +51,7 @@ def part1(data: str) -> Answer:
 
 
 def part2(data: str) -> Answer:
-    processed_data = process_input("day02.txt")
+    processed_data = data.splitlines()
 
     red = "r"
     orange = "o"

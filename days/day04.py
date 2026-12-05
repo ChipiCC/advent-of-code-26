@@ -1,14 +1,13 @@
 """Advent of Code 2026 - day 04."""
 
 from aoc.types import Answer
-from aoc.utils import process_input
 
 ANSWER_1: Answer | None = None
 ANSWER_2: Answer | None = None
 
 
 def part1(data: str) -> Answer:
-    processed_data = process_input("day04.txt")
+    processed_data = data.splitlines()
     # Needed AI AhHHHHHhhhhHHHHH :(
     def minimum_instructions(bar_code):
         for length in range(1, len(bar_code) + 1):
@@ -35,7 +34,7 @@ def part1(data: str) -> Answer:
 
 
 def part2(data: str) -> Answer:
-    processed_data = process_input("day04.txt")
+    processed_data = data.splitlines()
     one_line = "".join(processed_data)
     def minimum_instructions(bar_code):
         for length in range(1, len(bar_code) + 1):

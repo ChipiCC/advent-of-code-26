@@ -9,12 +9,8 @@ ANSWER_2: Answer | None = None
 
 
 def part1(data: str) -> Answer:
-    numbers = []
+    numbers = [int(line) for line in data.splitlines() if line]
     numbers_map = {}
-    with open("./inputs/day01.txt", encoding="utf-8") as f:
-        for line in f:
-            line = line.rstrip("\n")
-            numbers.append(int(line))
 
     for number in numbers:
         if number not in numbers_map:
