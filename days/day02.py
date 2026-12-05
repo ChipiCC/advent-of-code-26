@@ -1,4 +1,4 @@
-"""Advent of Code 2026 - day 01."""
+"""Advent of Code 2026 - day 02."""
 
 from math import prod
 
